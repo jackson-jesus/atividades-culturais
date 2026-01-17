@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades culturais</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Atividades culturais MVP</h1>
+                <div class="theme-toggle">
+                    <span id="theme-label">Tema escuro</span>
+                    <label class="switch" for="theme-switch">
+                        <input type="checkbox" id="theme-switch" aria-labelledby="theme-label">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+                    <section class="city-selector" aria-labelledby="city-selector-label">
+                <label id="city-selector-label" for="city-select">Selecione uma cidade:</label>
+                <select id="city-select" aria-describedby="city-selector-description">
+                    <option value="">Selecione uma cidade</option>
+                    <option value="sao_paulo">São Paulo</option>
+                    <option value="rio_de_janeiro">Rio de Janeiro</option>
+                    <option value="belo_horizonte">Belo Horizonte</option>
+                    <option value="salvador">Salvador</option>
+                    <option value="fortaleza">Fortaleza</option>
+                    <option value="brasilia">Brasília</option>
+                    <option value="curitiba">Curitiba</option>
+                    <option value="recife">Recife</option>
+                    <option value="porto_alegre">Porto Alegre</option>
+                </select>
+                <p id="city-selector-description" class="sr-only">Ao selecionar uma cidade, os feriados serão marcados no calendário. Clique em uma data marcada para ver os eventos culturais.</p>
+            </section>
+            
+        <div class="container">
+            <section class="calendar-section" aria-labelledby="calendar-title">
+                <h2 id="calendar-title" class="sr-only">Calendário do mês atual</h2>
+                <div class="calendar-container">
+                    <div class="calendar">
+                        <div class="calendar-header">
+                            <div class="calendar-title" id="current-month-year">Dezembro 2025</div>
+                            <div class="calendar-nav">
+                                <button class="nav-btn prev-month" aria-label="Mês anterior">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="nav-btn next-month" aria-label="Próximo mês">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="weekdays">
+                            <div>Dom</div>
+                            <div>Seg</div>
+                            <div>Ter</div>
+                            <div>Qua</div>
+                            <div>Qui</div>
+                            <div>Sex</div>
+                            <div>Sáb</div>
+                        </div>
+                        <div class="days" id="calendar-days">
+                            <!-- Dias do calendário serão gerados por JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="events-section" aria-labelledby="events-title">
+                <h2 id="events-title">Eventos culturais</h2>
+                <div class="events-list" id="events-list">
+                    <p class="no-events">Selecione uma data</p>
+                </div>
+            </section>
+
+            <section class="notification-section" aria-labelledby="notification-title">
+                <h2 id="notification-title">Receba informações sobre os eventos</h2>
+                <p>Escolha uma das opções abaixo</p>
+                <div class="notification-options">
+                    <button class="notification-btn whatsapp-btn" id="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> Receber via WhatsApp
+                    </button>
+                    <button class="notification-btn email-btn" id="email-btn">
+                        <i class="fas fa-envelope"></i> Receber via E-mail
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Atividades Culturais MVP &copy; 2025</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
